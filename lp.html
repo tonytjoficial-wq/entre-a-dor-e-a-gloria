@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Método Entre a Dor e a Glória® - Transforme Limitações em Propósito</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #4f46e5 0%, #8b5cf6 100%);
+        }
+        
+        .btn-primary {
+            background: linear-gradient(90deg, #f59e0b 0%, #ef4444 100%);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(239, 68, 68, 0.3);
+        }
+        
+        .step-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .testimonial-card {
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: scale(1.02);
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Header/Navigation -->
+    <header class="fixed w-full bg-white shadow-md z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <span class="text-2xl font-bold text-indigo-600">Entre a Dor e a Glória®</span>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#beneficios" class="font-medium hover:text-indigo-600 transition">Benefícios</a>
+                <a href="#metodo" class="font-medium hover:text-indigo-600 transition">Método</a>
+                <a href="#autor" class="font-medium hover:text-indigo-600 transition">Autor</a>
+                <a href="#oferta" class="font-medium hover:text-indigo-600 transition">Oferta</a>
+            </nav>
+            <button class="md:hidden text-gray-600" id="mobile-menu-button">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-white w-full py-4 px-4 shadow-lg" id="mobile-menu">
+            <a href="#beneficios" class="block py-2 font-medium hover:text-indigo-600 transition">Benefícios</a>
+            <a href="#metodo" class="block py-2 font-medium hover:text-indigo-600 transition">Método</a>
+            <a href="#autor" class="block py-2 font-medium hover:text-indigo-600 transition">Autor</a>
+            <a href="#oferta" class="block py-2 font-medium hover:text-indigo-600 transition">Oferta</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white pt-32 pb-20 px-4">
+        <div class="container mx-auto flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">Transforme suas limitações em propósito com o Método <span class="text-yellow-300">Entre a Dor e a Glória®</span></h1>
+                <p class="text-xl mb-8">Em apenas 20 minutos por dia, você aprenderá a converter suas fraquezas em vitórias e viver o propósito que Deus escreveu para sua vida.</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#oferta" class="btn-primary text-white font-bold py-4 px-8 rounded-full text-center">Quero minha transformação</a>
+                    <a href="#metodo" class="bg-white text-indigo-600 font-bold py-4 px-8 rounded-full text-center">Como funciona</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="relative w-full max-w-md">
+                    <img src="banner-inicio.avif" alt="Livro Entre a Dor e a Glória" class="rounded-lg shadow-2xl floating">
+                    <div class="absolute -bottom-5 -right-5 bg-yellow-400 text-gray-900 font-bold py-2 px-6 rounded-full shadow-lg">
+                        <span class="text-sm">OFERTA POR TEMPO LIMITADO</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bible Verse -->
+    <section class="bg-yellow-50 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-xl md:text-2xl italic font-medium text-gray-800">"Mas ele me disse: 'A minha graça é suficiente para você, pois o meu poder se aperfeiçoa na fraqueza'. Portanto, eu me gloriarei ainda mais alegremente em minhas fraquezas, para que o poder de Cristo repouse em mim."</p>
+            <p class="mt-2 font-bold text-indigo-600">2 Coríntios 12:9</p>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="beneficios" class="py-16 px-4 bg-white">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">O que você vai conquistar com este método</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Em apenas 20 minutos por dia, você terá acesso a ferramentas poderosas para transformar sua vida</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-8 rounded-xl shadow-md">
+                    <div class="text-indigo-600 text-4xl mb-4">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Superação emocional</h3>
+                    <p class="text-gray-600">Aprenda a lidar com suas emoções e transformar a dor em força motriz para sua vida.</p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-xl shadow-md">
+                    <div class="text-indigo-600 text-4xl mb-4">
+                        <i class="fas fa-bible"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Propósito divino</h3>
+                    <p class="text-gray-600">Descubra o plano que Deus tem para sua vida e como suas limitações fazem parte desse plano.</p>
+                </div>
+                
+                              
+                <div class="bg-gray-50 p-8 rounded-xl shadow-md">
+                    <div class="text-indigo-600 text-4xl mb-4">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Mentalidade vencedora</h3>
+                    <p class="text-gray-600">Desenvolva uma nova forma de pensar que transforma obstáculos em oportunidades.</p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-xl shadow-md">
+                    <div class="text-indigo-600 text-4xl mb-4">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Apoio familiar</h3>
+                    <p class="text-gray-600">Ferramentas para ajudar seus familiares a entenderem e apoiarem sua jornada.</p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-xl shadow-md">
+                    <div class="text-indigo-600 text-4xl mb-4">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Histórias inspiradoras</h3>
+                    <p class="text-gray-600">Acompanhe casos reais de superação que vão motivar você a continuar sua caminhada.</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#oferta" class="btn-primary text-white font-bold py-4 px-8 rounded-full inline-block">Quero começar minha transformação</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Method Section -->
+    <section id="metodo" class="py-16 px-4 bg-gray-50">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Os 7 Passos do Método Entre a Dor e a Glória®</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Um caminho claro e bíblico para transformar suas limitações em propósito</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-md step-card transition duration-300">
+                    <div class="bg-indigo-100 text-indigo-800 w-12 h-12 rounded-full flex items-center justify-center font-bold text-xl mb-4">1</div>
+                    <h3 class="text-xl font-bold mb-3">Reconhecimento</h3>
+                    <p class="text-gray-600">Entenda e aceite suas limitações como parte da jornada que Deus preparou para você.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-md step-card transition duration-300">
+                    <div class="bg-indigo-100 text-indigo-800 w-12 h-12 rounded-full flex items-center justify-center font-bold text-xl mb-4">2</div>
+                    <h3 class="text-xl font-bold mb-3">Entrega</h3>
+                    <p class="text-gray-600">Coloque suas fraquezas nas mãos de Deus e permita que Ele trabalhe através delas.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-md step-card transition duration-300">
+                    <div class="bg-indigo-100 text-indigo-800 w-12 h-12 rounded-full flex items-center justify-center font-bold text-xl mb-4">3</div>
+                    <h3 class="text-xl font-bold mb-3">Perspectiva</h3>
+                    <p class="text-gray-600">Mude seu olhar sobre as dificuldades, vendo-as como oportunidades para o agir divino.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-md step-card transition duration-300">
+                    <div class="bg-indigo-100 text-indigo-800 w-12 h-12 rounded-full flex items-center justify-center font-bold text-xl mb-4">4</div>
+                    <h3 class="text-xl font-bold mb-3">Propósito</h3>
+                    <p class="text-gray-600">Descubra como suas limitações se conectam ao plano maior que Deus tem para sua vida.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-md step-card transition duration-300">
+                    <div class="bg-indigo-100 text-indigo-800 w-12 h-12 rounded-full flex items-center justify-center font-bold text-xl mb-4">5</div>
+                    <h3 class="text-xl font-bold mb-3">Ação</h3>
+                    <p class="text-gray-600">Coloque em prática estratégias concretas para superar desafios diários.</p>
+                </div>
+                
+                
+                <div class="bg-white p-8 rounded-xl shadow-md step-card transition duration-300 col-span-1 md:col-span-2 lg:col-span-1 mx-auto">
+                    <div class="bg-indigo-100 text-indigo-800 w-12 h-12 rounded-full flex items-center justify-center font-bold text-xl mb-4">7</div>
+                    <h3 class="text-xl font-bold mb-3">Legado</h3>
+                    <p class="text-gray-600">Aprenda a usar sua história para inspirar outras pessoas e glorificar a Deus.</p>
+                </div>
+            </div>
+            
+            <div class="mt-12 bg-indigo-50 rounded-xl p-8 flex flex-col md:flex-row items-center">
+                <div class="md:w-2/3 mb-6 md:mb-0">
+                    <h3 class="text-2xl font-bold mb-3 text-indigo-800">Inclui Plano de Ação Prático</h3>
+                    <p class="text-gray-700">Cada passo vem com exercícios práticos e um plano de ação personalizado para você aplicar imediatamente em sua vida.</p>
+                </div>
+                <div class="md:w-1/3 text-center md:text-right">
+                    <a href="#oferta" class="btn-primary text-white font-bold py-3 px-6 rounded-full inline-block">Quero meu plano de ação</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Author Section -->
+    <section id="autor" class="py-16 px-4 bg-white">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/3 mb-8 md:mb-0 flex justify-center">
+                    <div class="relative">
+                        <img src="edvaldo-perfil.jpg" alt="Autor do Método" class="rounded-full w-64 h-64 object-cover border-4 border-indigo-100 shadow-lg">
+                        <div class="absolute -bottom-2 -right-2 bg-yellow-400 text-gray-900 font-bold py-1 px-3 rounded-full text-sm">
+                            <i class="fas fa-medal mr-1"></i> Atleta
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-2/3 md:pl-12">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Conheça a história por trás do método</h2>
+                    <p class="text-lg mb-4">Depois de contrair poliomielite na infância, enfrentei inúmeros desafios físicos e emocionais. Mas descobri que <span class="font-bold text-indigo-600">"a fraqueza do homem é o palco da glória de Deus"</span>.</p>
+                    <p class="text-lg mb-4">Transformei minhas limitações em força, tornando-me vice-campeão brasileiro de Parabadminton e construindo uma empresa de sucesso.</p>
+                    <p class="text-lg mb-6">Agora, minha missão é compartilhar esse método que me ajudou a transformar dor em glória, para que você também possa viver o propósito que Deus preparou para sua vida.</p>
+                    <div class="bg-gray-100 p-4 rounded-lg border-l-4 border-indigo-500">
+                        <p class="italic text-gray-700">"Quantas vezes você já pensou em desistir? Eu também já estive lá. Mas hoje posso dizer que cada limitação foi uma oportunidade para Deus mostrar Seu poder em minha vida."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 px-4 bg-indigo-50">
+        <div class="container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Histórias de transformação</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Veja o que estão falando sobre o Método Entre a Dor e a Glória®</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-md testimonial-card">
+                    <div class="flex items-center mb-4">
+                        <img src="https://randomuser.me/api/portraits/women/43.jpg" alt="Depoimento" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Ana Clara</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Depois de um acidente que me deixou em cadeira de rodas, entrei em depressão. O método me mostrou como minha nova realidade poderia ser usada por Deus. Hoje ministro para outras pessoas com deficiência!"</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-md testimonial-card">
+                    <div class="flex items-center mb-4">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Depoimento" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Carlos Eduardo</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Como pai de uma criança com autismo, me sentia perdido. Os 7 passos me deram ferramentas práticas para ajudar meu filho e entender que isso faz parte do propósito de Deus para nossa família."</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl shadow-md testimonial-card">
+                    <div class="flex items-center mb-4">
+                        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Depoimento" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Mariana</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">"Sofri bullying a vida toda por ser baixa. Através do método, entendi que minha altura não era um defeito, mas uma característica que Deus poderia usar de maneira única. Hoje ajudo adolescentes com autoestima."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offer Section -->
+    <section id="oferta" class="py-16 px-4 bg-white">
+        <div class="container mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">O que você vai receber</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Um pacote completo para sua transformação em apenas 20 minutos por dia</p>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row gap-8">
+                <div class="lg:w-1/2 bg-gray-50 rounded-xl p-8 shadow-md">
+                    <h3 class="text-2xl font-bold mb-6 text-center text-indigo-700">Pacote Completo + Bônus</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-indigo-100 text-indigo-800 p-2 rounded-full mr-4">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Manual Completo</h4>
+                                <p class="text-gray-600">O guia definitivo com os 7 passos para transformar limitações em propósito.</p>
+                            </div>
+                        </div>
+                        
+                                            
+                                        
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2 bg-indigo-700 text-white rounded-xl p-8 shadow-lg">
+                    <h3 class="text-2xl font-bold mb-6 text-center">Bônus Exclusivos</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-yellow-400 text-gray-900 p-2 rounded-full mr-4">
+                                <i class="fas fa-gift"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Guia "Versículos para Superação"</h4>
+                                <p class="text-indigo-100">Uma coletânea de passagens bíblicas para fortalecer sua fé nos momentos difíceis.</p>
+                            </div>
+                        </div>
+                        
+                                           
+                        <div class="flex items-start">
+                            <div class="bg-yellow-400 text-gray-900 p-2 rounded-full mr-4">
+                                <i class="fas fa-gift"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">"Superação em Família"</h4>
+                                <p class="text-indigo-100">Dicas práticas para ajudar seus familiares a entenderem e apoiarem sua jornada.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-10 bg-indigo-800 rounded-lg p-6">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="line-through text-indigo-300">De R$ 97,00</span>
+                            <span class="bg-yellow-400 text-gray-900 font-bold py-1 px-3 rounded-full">+70% OFF</span>
+                        </div>
+                        <div class="text-4xl font-bold mb-2">R$ 27,00</div>
+                        <p class="text-indigo-200 mb-4">ou 2x de R$ 14,00 no cartão</p>
+                        
+                        <a href="#" class="btn-primary text-white font-bold py-4 px-8 rounded-full w-full text-center block">Quero minha transformação agora</a>
+                        
+                        <div class="mt-4 flex items-center justify-center">
+                            <img src="selo-site-seguro.gif" alt="Site Seguro" class="h-10">
+                            <p class="ml-2 text-sm text-indigo-200">Compra 100% segura</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guarantee -->
+    <section class="py-16 px-4 bg-gray-50">
+        <div class="container mx-auto max-w-4xl">
+            <div class="bg-white rounded-xl shadow-md p-8 md:p-12 flex flex-col md:flex-row items-center">
+                <div class="md:w-1/3 mb-6 md:mb-0 flex justify-center">
+                    <img src="https://cdn-icons-png.flaticon.com/512/4776/4776924.png" alt="Garantia" class="w-32 h-32">
+                </div>
+                <div class="md:w-2/3 md:pl-8">
+                    <h3 class="text-2xl font-bold mb-4 text-indigo-700">Garantia Incondicional de 7 Dias</h3>
+                    <p class="text-gray-600 mb-4">Se em até 7 dias você achar que o Método Entre a Dor e a Glória® não é para você, basta enviar um email e devolveremos 100% do seu investimento, sem questionamentos.</p>
+                    <p class="font-bold text-gray-800">Sem risco nenhum para você!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-16 px-4 bg-white">
+        <div class="container mx-auto max-w-4xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Perguntas Frequentes</h2>
+                <p class="text-xl text-gray-600">Tire suas dúvidas sobre o Método Entre a Dor e a Glória®</p>
+            </div>
+            
+            <div class="space-y-4">
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-4 bg-gray-50 hover:bg-gray-100 font-medium flex justify-between items-center">
+                        <span>Não gosto de ler/tenho pouco tempo. Esse método é para mim?</span>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer p-4 bg-white hidden">
+                        <p class="text-gray-600">Sim! O método foi projetado para pessoas ocupadas. O conteúdo permite que você absorva mesmo com uma rotina apertada. Você pode consumir o material a qualquer tempo em qualquer lugar.</p>
+                    </div>
+                </div>
+                
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-4 bg-gray-50 hover:bg-gray-100 font-medium flex justify-between items-center">
+                        <span>Isso é mais um livro de autoajuda?</span>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer p-4 bg-white hidden">
+                        <p class="text-gray-600">Não! O Método Entre a Dor e a Glória® vai além da autoajuda convencional. É um guia prático baseado em princípios bíblicos e na experiência real do autor, que transformou suas próprias limitações em conquistas extraordinárias. Você receberá ferramentas testadas e comprovadas, não apenas teorias.</p>
+                    </div>
+                </div>
+                
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-4 bg-gray-50 hover:bg-gray-100 font-medium flex justify-between items-center">
+                        <span>Funciona mesmo para o meu caso específico?</span>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer p-4 bg-white hidden">
+                        <p class="text-gray-600">O método aborda princípios universais que podem ser aplicados a qualquer tipo de limitação - física, emocional ou circunstancial. Já ajudamos pessoas com deficiências físicas, condições crônicas, traumas emocionais e diversas outras situações. A garantia de 7 dias permite que você experimente sem risco.</p>
+                    </div>
+                </div>
+                
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-4 bg-gray-50 hover:bg-gray-100 font-medium flex justify-between items-center">
+                        <span>Religião não é minha praia. Vale a pena mesmo assim?</span>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer p-4 bg-white hidden">
+                        <p class="text-gray-600">Embora o método tenha fundamentação bíblica, as estratégias práticas podem ser úteis independentemente de sua fé. Muitos participantes não-religiosos relatam benefícios significativos nas técnicas de ressignificação e superação. A abordagem é respeitosa e focada em resultados.</p>
+                    </div>
+                </div>
+                
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-question w-full text-left p-4 bg-gray-50 hover:bg-gray-100 font-medium flex justify-between items-center">
+                        <span>Como receberei o material?</span>
+                        <i class="fas fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer p-4 bg-white hidden">
+                        <p class="text-gray-600">Os materiais serão disponibilizados imediatamente após a confirmação do pagamento em uma área de membros exclusiva. Você também receberá instruções por email para acessar.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <p class="text-xl mb-6">Ainda tem dúvidas? Entre em contato conosco:</p>
+                <a href="https://wa.me/5586988359640" class="inline-block bg-indigo-600 text-white font-bold py-3 px-6 rounded-full hover:bg-indigo-700 transition">
+                    <i class="fas fa-envelope mr-2"></i> contato
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-16 px-4 hero-gradient text-white">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Sua fraqueza é o palco onde Deus revela Seu poder</h2>
+            <p class="text-xl mb-8 max-w-3xl mx-auto">Não deixe suas limitações definirem seu futuro. Comece hoje sua jornada de transformação com o Método Entre a Dor e a Glória®.</p>
+            
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="#oferta" class="btn-primary text-white font-bold py-4 px-8 rounded-full">Quero minha transformação</a>
+                <a href="#beneficios" class="bg-white text-indigo-600 font-bold py-4 px-8 rounded-full">Conhecer mais benefícios</a>
+            </div>
+            
+            <div class="mt-8 flex justify-center">
+                <div class="flex items-center">
+                    <div class="flex -space-x-2">
+                        <img src="https://randomuser.me/api/portraits/women/12.jpg" class="w-10 h-10 rounded-full border-2 border-white" alt="Cliente">
+                        <img src="https://randomuser.me/api/portraits/men/15.jpg" class="w-10 h-10 rounded-full border-2 border-white" alt="Cliente">
+                        <img src="https://randomuser.me/api/portraits/women/33.jpg" class="w-10 h-10 rounded-full border-2 border-white" alt="Cliente">
+                    </div>
+                    <div class="ml-4 text-left">
+                        <p class="text-sm font-medium">+1.437 pessoas transformadas</p>
+                        <div class="flex text-yellow-300">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-4">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-8 md:mb-0">
+                    <h3 class="text-2xl font-bold mb-4">Entre a Dor e a Glória®</h3>
+                    <p class="mb-4 text-gray-400">Sua fraqueza é o palco onde Deus revela Seu poder.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://wa.me/5586988359640"" class="text-gray-400 hover:text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://wa.me/5586988359640"" class="text-gray-400 hover:text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/5586988359640"" class="text-gray-400 hover:text-white"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="mb-8 md:mb-0">
+                    <h4 class="font-bold mb-4">Links Úteis</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#beneficios" class="text-gray-400 hover:text-white">Benefícios</a></li>
+                        <li><a href="#metodo" class="text-gray-400 hover:text-white">Método</a></li>
+                        <li><a href="#autor" class="text-gray-400 hover:text-white">Autor</a></li>
+                        <li><a href="#oferta" class="text-gray-400 hover:text-white">Oferta</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Termos de Uso</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Contato</h4>
+                    <ul class="space-y-2">
+                        
+                        <li class="flex items-center text-gray-400"><i class="fas fa-phone mr-2"></i> (86) 98835-9640</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-500 text-sm">
+                <p>© 2025 Método Entre a Dor e a Glória®. Todos os direitos reservados.</p>
+                <p class="mt-2">Este produto não garante a obtenção de resultados. Qualquer referência ao desempenho de uma estratégia não deve ser interpretada como uma garantia de resultados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/5586988359640" class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-2xl shadow-lg hover:bg-green-600 transition" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // FAQ accordion
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const icon = question.querySelector('i');
+                
+                // Toggle answer
+                answer.classList.toggle('hidden');
+                
+                // Rotate icon
+                if (answer.classList.contains('hidden')) {
+                    icon.style.transform = 'rotate(0deg)';
+                } else {
+                    icon.style.transform = 'rotate(180deg)';
+                }
+                
+                // Close other answers
+                faqQuestions.forEach(q => {
+                    if (q !== question) {
+                        q.nextElementSibling.classList.add('hidden');
+                        q.querySelector('i').style.transform = 'rotate(0deg)';
+                    }
+                });
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    mobileMenu.classList.add('hidden');
+                    
+                    // Scroll to target
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
